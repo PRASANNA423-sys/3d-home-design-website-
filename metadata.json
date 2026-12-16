@@ -1,0 +1,8 @@
+{
+  "name": "Plot 51 G+1 Residence — 3D Architecture & Construction Studio",
+  "description": "Interactive 3D architectural elevations, integrated with a real-time material editor and lighting simulation tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
